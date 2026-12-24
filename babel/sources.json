@@ -1,0 +1,690 @@
+{
+"files": [
+"Assets/lang/zh_CN.json",
+"Assets/Audio/hq/east/words.json",
+"Assets/Audio/shouts/bank.json",
+"Assets/Audio/radio/lines/lines.json",
+"Assets/Audio/radio/lines/jimmy.json",
+"Assets/Audio/radio/lines/east.json",
+"scripts/ui/wiki/wiki_words.gdc",
+"scripts/core/patch_notes.gdc",
+"scripts/fx/battle_shouts.gdc",
+"scripts/ui/menu.gdc",
+"scripts/ai/interrogation.gdc",
+"scripts/core/net.gdc",
+"scripts/logistics/rts_ops.gdc",
+"scripts/ui/saved_games_page.gdc",
+"scripts/ui/force_menu.gdc",
+"scripts/core/save_game.gdc",
+"scripts/core/quick_match.gdc",
+"scripts/ui/command.gdc",
+"scripts/ui/loadout_menu.gdc",
+"scripts/ui/lobby_page.gdc",
+"scripts/ui/sandbox_mind.gdc",
+"scripts/core/game.gdc",
+"scripts/ui/chat_box.gdc",
+"scripts/core/hotkeys.gdc",
+"scripts/ui/trench_bar.gdc",
+"scripts/core/steam_footage.gdc",
+"scripts/ui/campaign_staff.gdc",
+"scripts/ai/soldier_brain.gdc",
+"scripts/ui/hotkey_words.gdc",
+"scripts/ui/sandbox_squads.gdc",
+"scripts/ui/army_menu.gdc",
+"scripts/ui/base_worth.gdc",
+"scripts/ui/campaign_base_panel.gdc",
+"scripts/ui/campaign_page.gdc",
+"scripts/ui/quick_match_card.gdc",
+"scripts/ui/ui_guide_stats.gdc",
+"scripts/core/net_garrison.gdc",
+"scripts/modes/first_battle.gdc",
+"scripts/ui/match_wait_card.gdc",
+"scripts/ui/campaign_prisoners_panel.gdc",
+"scripts/ui/clip_share_panel.gdc",
+"scripts/ui/hunt_page.gdc",
+"scripts/ai/order_why.gdc",
+"scripts/ui/after_action.gdc",
+"scripts/ui/campaign_map_guns.gdc",
+"scripts/ui/campaign_supply_card.gdc",
+"scripts/ui/front_reserve_chip.gdc",
+"scripts/ui/survival_page.gdc",
+"scripts/ui/ui_guide_words.gdc",
+"scripts/ui/auto_battler_page.gdc",
+"scripts/ui/rts_panel.gdc",
+"scripts/ui/sandbox_tray.gdc",
+"scripts/ui/tester_menu.gdc",
+"scripts/core/graphics_fallback.gdc",
+"scripts/core/steam_clips.gdc",
+"scripts/ui/campaign_map.gdc",
+"scripts/ui/campaign_map_fires.gdc",
+"scripts/ui/campaign_map_pens.gdc",
+"scripts/ui/campaign_plate.gdc",
+"scripts/ui/front_line_bar.gdc",
+"scripts/ui/royale_pact_panel.gdc",
+"scripts/ui/royale_page.gdc",
+"scripts/ui/rts_radar.gdc",
+"scripts/ui/rts_sidebar.gdc",
+"scripts/ai/campaign_commander.gdc",
+"scripts/core/build_order.gdc",
+"scripts/ui/aar_story.gdc",
+"scripts/ui/campaign_arrivals.gdc",
+"scripts/ui/campaign_diary_panel.gdc",
+"scripts/ui/campaign_map_roads.gdc",
+"scripts/ui/campaign_unit_card.gdc",
+"scripts/ui/defend_front_plate.gdc",
+"scripts/ui/dossier.gdc",
+"scripts/ui/gun_panel.gdc",
+"scripts/ui/hover_plate.gdc",
+"scripts/ui/match_pause_banner.gdc",
+"scripts/ui/pause_menu.gdc",
+"scripts/ui/screen_fit.gdc",
+"scripts/ui/squad_card.gdc",
+"scripts/ui/tv_card.gdc",
+"scripts/ui/ui_guide_sandbox.gdc",
+"scripts/world/map_gen.gdc",
+"scripts/core/steam_join.gdc",
+"scripts/core/steam_link.gdc",
+"scripts/logistics/rts_economy.gdc",
+"scripts/ui/campaign_map_morale.gdc",
+"scripts/ui/campaign_map_staff.gdc",
+"scripts/ui/city_assault_plate.gdc",
+"scripts/ui/defence_brush.gdc",
+"scripts/ui/fob_menu.gdc",
+"scripts/ui/front_gen_view.gdc",
+"scripts/ui/hotkey_board.gdc",
+"scripts/ui/hull_card.gdc",
+"scripts/ui/loading_tips.gdc",
+"scripts/ui/lobby_parts.gdc",
+"scripts/ui/map_gen_page.gdc",
+"scripts/ui/map_pencil.gdc",
+"scripts/ui/post_marks.gdc",
+"scripts/ui/replay_warn_card.gdc",
+"scripts/ui/sandbox_build_panel.gdc",
+"scripts/ui/sandbox_note.gdc",
+"scripts/ui/squad_pips.gdc",
+"scripts/ui/supply_drop_mark.gdc",
+"scripts/ui/ui_guide.gdc",
+"scripts/ui/ui_guide_spots.gdc",
+"scripts/core/early_access.gdc",
+"scripts/core/net_front_mode_test.gdc",
+"scripts/fx/para_canopy.gdc",
+"scripts/logistics/campaign_reinforcements.gdc",
+"scripts/logistics/campaign_victory.gdc",
+"scripts/logistics/capture_points.gdc",
+"scripts/logistics/front_drive_in.gdc",
+"scripts/logistics/general_mind.gdc",
+"scripts/logistics/rts_empty_base.gdc",
+"scripts/modes/benchmark.gdc",
+"scripts/modes/hunt_drops.gdc",
+"scripts/ui/aar_map.gdc",
+"scripts/ui/ammo_readout.gdc",
+"scripts/ui/campaign_delivery.gdc",
+"scripts/ui/console_look.gdc",
+"scripts/ui/defend_page.gdc",
+"scripts/ui/drone_panel.gdc",
+"scripts/ui/extreme_note.gdc",
+"scripts/ui/fog_ground.gdc",
+"scripts/ui/fortify_menu.gdc",
+"scripts/ui/front_defend_page.gdc",
+"scripts/ui/high_command_alerts.gdc",
+"scripts/ui/hull_readout.gdc",
+"scripts/ui/hunt_army_view.gdc",
+"scripts/ui/outpost_place.gdc",
+"scripts/ui/pen_mark.gdc",
+"scripts/ui/perf_lab_panel.gdc",
+"scripts/ui/report_guide.gdc",
+"scripts/ui/royale_roster.gdc",
+"scripts/ui/stats_sheet.gdc",
+"scripts/ui/tos_fire_plan.gdc",
+"scripts/ui/trench_markers.gdc",
+"scripts/ui/workshop_page.gdc",
+"scripts/ui/world_tags.gdc"
+],
+"joined": [
+"scripts/ui/menu.gdc",
+"scripts/ui/force_menu.gdc",
+"scripts/ui/command.gdc",
+"scripts/ui/loadout_menu.gdc",
+"scripts/core/game.gdc",
+"scripts/ui/army_menu.gdc",
+"scripts/ui/drone_panel.gdc",
+"scripts/ui/fortify_menu.gdc",
+"scripts/ui/perf_lab_panel.gdc",
+"scripts/ui/stats_sheet.gdc"
+],
+"composed": {
+"6e9917109796b9c0": [
+"%s ",
+"#c123b11aa6706474"
+],
+"e9002e8d212b804d": [
+"#1e731d69f28cb1d5",
+"#df76b4cbeb8e91fc"
+],
+"72bb47fd5a515e2f": [
+"#1e731d69f28cb1d5",
+"#f1ec149630c3cb25",
+"#baa786b0dd496740"
+],
+"42af25c81840a3f4": [
+"#1e731d69f28cb1d5",
+"#aaac35b2f7e48d4a",
+"#baa786b0dd496740"
+],
+"11f9008b891561e8": [
+"#1e1e53bdbdd991cd",
+"#df76b4cbeb8e91fc"
+],
+"dea491f4ac6e7d19": [
+"#1e1e53bdbdd991cd",
+"#f1ec149630c3cb25",
+"#baa786b0dd496740"
+],
+"6896576071d83f63": [
+"#1e1e53bdbdd991cd",
+"#aaac35b2f7e48d4a",
+"#baa786b0dd496740"
+],
+"84ec7283fde8acf1": [
+"#05f6cb8ecaa2d255",
+"#df76b4cbeb8e91fc"
+],
+"5b15d5e9bb5e1f8d": [
+"#05f6cb8ecaa2d255",
+"#f1ec149630c3cb25",
+"#baa786b0dd496740"
+],
+"543541993303fa0e": [
+"#05f6cb8ecaa2d255",
+"#aaac35b2f7e48d4a",
+"#baa786b0dd496740"
+],
+"45d713c012030aa4": [
+"#4286cb0354d4132d",
+"#df76b4cbeb8e91fc"
+],
+"2ec1ce2e71ab81cc": [
+"#4286cb0354d4132d",
+"#f1ec149630c3cb25",
+"#baa786b0dd496740"
+],
+"f9a0030d01e3dc92": [
+"#4286cb0354d4132d",
+"#aaac35b2f7e48d4a",
+"#baa786b0dd496740"
+],
+"b614d9f4cac469a9": [
+"#f1a9274aabe643fd",
+"#df76b4cbeb8e91fc"
+],
+"929bad8f483bccd1": [
+"#f1a9274aabe643fd",
+"#f1ec149630c3cb25",
+"#baa786b0dd496740"
+],
+"3b2641c0cb3296e4": [
+"#f1a9274aabe643fd",
+"#aaac35b2f7e48d4a",
+"#baa786b0dd496740"
+],
+"0f99595674761b58": [
+"#ce74509760063d6d",
+"#df76b4cbeb8e91fc"
+],
+"8f0673ed47d33670": [
+"#ce74509760063d6d",
+"#f1ec149630c3cb25",
+"#baa786b0dd496740"
+],
+"f6adf5305166e54b": [
+"#ce74509760063d6d",
+"#aaac35b2f7e48d4a",
+"#baa786b0dd496740"
+],
+"9e03f264422986f6": [
+"#a7f636076f185727",
+"#df76b4cbeb8e91fc"
+],
+"f4bf7bb7370bc8b6": [
+"#a7f636076f185727",
+"#f1ec149630c3cb25",
+"#baa786b0dd496740"
+],
+"7ea4221ee234feeb": [
+"#a7f636076f185727",
+"#aaac35b2f7e48d4a",
+"#baa786b0dd496740"
+],
+"9ef90bed749874dc": [
+"#36108f1c4360625d",
+"#df76b4cbeb8e91fc"
+],
+"0eea6fd9c8d1d080": [
+"#36108f1c4360625d",
+"#f1ec149630c3cb25",
+"#baa786b0dd496740"
+],
+"5c34ab1846b054fb": [
+"#36108f1c4360625d",
+"#aaac35b2f7e48d4a",
+"#baa786b0dd496740"
+],
+"25f3533f5d0cf73e": [
+"1  ·  ",
+"#070c4ca23205c565"
+],
+"fbf0f21deb52a932": [
+"2  ·  ",
+"#c0241eae411627c1"
+],
+"a4dfa42c241eef15": [
+"3  ·  ",
+"#29d5bb8446fbfa82"
+],
+"851edb270258fa45": [
+"4  ·  ",
+"#acea81eecab78d90"
+],
+"72fd64640d181782": [
+"5  ·  ",
+"#45fa6e02a0ccd996"
+],
+"2eea2c41af480a7c": [
+"#f4afe7ef652f3b82",
+"   ·   %s"
+],
+"53211d3fe2b3ed64": [
+"#538559eabcaeb402",
+"   ·   %s"
+],
+"38357dcc099fe2fe": [
+"#263687fca8c70bbb",
+"   ·   %s"
+],
+"718baa40eb73b43f": [
+"%d ",
+"#0eb29f5d6149e847",
+". ",
+"#169a29376c0fcc65",
+"g it",
+"#3501c7e67e015090",
+"#a850c17cba5eb16b",
+" it. ",
+"#32f68a60cef40fae",
+" ",
+"#f75cac02116d825a",
+" it ",
+"#3262d48df5d75e34",
+". ",
+"#92b09c7c48c520c3",
+"-",
+"#a8affc088cbca89f",
+" l",
+"#68d5d1f1f90a79bf",
+" go."
+],
+"30e9bdef1e48537f": [
+"%d ",
+"#0eb29f5d6149e847",
+". ",
+"#169a29376c0fcc65",
+"g ",
+"#e886b5e8a9e6a8b1",
+"#3501c7e67e015090",
+"#a850c17cba5eb16b",
+" ",
+"#e886b5e8a9e6a8b1",
+". ",
+"#32f68a60cef40fae",
+" ",
+"#f75cac02116d825a",
+" ",
+"#e886b5e8a9e6a8b1",
+" ",
+"#3262d48df5d75e34",
+". ",
+"#92b09c7c48c520c3",
+"-",
+"#a8affc088cbca89f",
+" l",
+"#68d5d1f1f90a79bf",
+" go."
+],
+"7b48c9280f06973b": [
+"#8e44b2127a4fb456",
+" · ",
+"#e79e28e70ec8bd22"
+],
+"2a7786ea1ab2cfc4": [
+"#8e44b2127a4fb456",
+" · ",
+"#5c9079b4e24d0e09",
+"#7d22cf51420f4806"
+],
+"6ac2d7e90bcc2d7f": [
+"#8e44b2127a4fb456",
+" · ",
+"#5c9079b4e24d0e09",
+"#f1ed9fade29b8fb4"
+],
+"fd915a635c14c205": [
+"#5c9079b4e24d0e09",
+"#f1ed9fade29b8fb4"
+],
+"7ba79807ee5c69b1": [
+"%s ",
+"#d274a9c8f5120b05"
+],
+"f49f628a7176d897": [
+"x1.5 A BUDDY"
+],
+"4e0aa37256ca4a44": [
+"x2 A BUDDY"
+],
+"9ffc66bb35a2c97c": [
+"x3 A BUDDY"
+],
+"ec51c316fa9832c9": [
+"#87faf6054b89df9b",
+"%s"
+],
+"48806f234141fd0e": [
+"%s · ",
+"#cef7c09706474b38",
+" · ",
+"#d9b8eab0a487ccb9",
+" · ",
+"#1e3591b4856ae2d0",
+" · %s"
+],
+"985e621d634d0ee9": [
+"%s · ",
+"#cef7c09706474b38",
+" · ",
+"#d9b8eab0a487ccb9",
+" · ",
+"#1e3591b4856ae2d0",
+" · %s."
+],
+"f987826e605cc5f2": [
+"%s · ",
+"#cef7c09706474b38",
+" · ",
+"#d9b8eab0a487ccb9",
+" · ",
+"#ea006817490fa9c5",
+" · ",
+"#1e3591b4856ae2d0",
+" · %s"
+],
+"2e108d6039b5b4c8": [
+"%s · ",
+"#cef7c09706474b38",
+" · ",
+"#d9b8eab0a487ccb9",
+" · ",
+"#ea006817490fa9c5",
+" · ",
+"#1e3591b4856ae2d0",
+" · %s."
+],
+"f11ee33470685f90": [
+"%s · ",
+"#cef7c09706474b38",
+" · ",
+"#d9b8eab0a487ccb9",
+" · ",
+"#d7319e805273581b",
+" · ",
+"#1e3591b4856ae2d0",
+" · %s"
+],
+"8f43cfda8551135d": [
+"%s · ",
+"#cef7c09706474b38",
+" · ",
+"#d9b8eab0a487ccb9",
+" · ",
+"#d7319e805273581b",
+" · ",
+"#1e3591b4856ae2d0",
+" · %s."
+],
+"ac3cd7d928c5c2c8": [
+"%s · ",
+"#cef7c09706474b38",
+" · ",
+"#d9b8eab0a487ccb9",
+" · ",
+"#aad8041cb7509dbf",
+" · %s"
+],
+"eebfe4869b2f8cbe": [
+"%s · ",
+"#cef7c09706474b38",
+" · ",
+"#d9b8eab0a487ccb9",
+" · ",
+"#aad8041cb7509dbf",
+" · %s."
+],
+"704c37b2b14e42b1": [
+"%s · ",
+"#cef7c09706474b38",
+" · ",
+"#d9b8eab0a487ccb9",
+" · ",
+"#ea006817490fa9c5",
+" · ",
+"#aad8041cb7509dbf",
+" · %s"
+],
+"83a883722d8ff2be": [
+"%s · ",
+"#cef7c09706474b38",
+" · ",
+"#d9b8eab0a487ccb9",
+" · ",
+"#ea006817490fa9c5",
+" · ",
+"#aad8041cb7509dbf",
+" · %s."
+],
+"72e202c73d9fc9d4": [
+"%s · ",
+"#cef7c09706474b38",
+" · ",
+"#d9b8eab0a487ccb9",
+" · ",
+"#d7319e805273581b",
+" · ",
+"#aad8041cb7509dbf",
+" · %s"
+],
+"be97857f86686621": [
+"%s · ",
+"#cef7c09706474b38",
+" · ",
+"#d9b8eab0a487ccb9",
+" · ",
+"#d7319e805273581b",
+" · ",
+"#aad8041cb7509dbf",
+" · %s."
+],
+"a6c556f8da2d3277": [
+"%s · ",
+"#cef7c09706474b38",
+" · ",
+"#10fe821749dc9b59",
+" · ",
+"#1e3591b4856ae2d0",
+" · %s"
+],
+"6b5262f47eea4ad2": [
+"%s · ",
+"#cef7c09706474b38",
+" · ",
+"#10fe821749dc9b59",
+" · ",
+"#1e3591b4856ae2d0",
+" · %s."
+],
+"0d3102bec3757091": [
+"%s · ",
+"#cef7c09706474b38",
+" · ",
+"#10fe821749dc9b59",
+" · ",
+"#ea006817490fa9c5",
+" · ",
+"#1e3591b4856ae2d0",
+" · %s"
+],
+"c155e8170cb3b0bd": [
+"%s · ",
+"#cef7c09706474b38",
+" · ",
+"#10fe821749dc9b59",
+" · ",
+"#ea006817490fa9c5",
+" · ",
+"#1e3591b4856ae2d0",
+" · %s."
+],
+"2065ec0799d45575": [
+"%s · ",
+"#cef7c09706474b38",
+" · ",
+"#10fe821749dc9b59",
+" · ",
+"#d7319e805273581b",
+" · ",
+"#1e3591b4856ae2d0",
+" · %s"
+],
+"cf25ddd5f5fddf0c": [
+"%s · ",
+"#cef7c09706474b38",
+" · ",
+"#10fe821749dc9b59",
+" · ",
+"#d7319e805273581b",
+" · ",
+"#1e3591b4856ae2d0",
+" · %s."
+],
+"3fd482157c74b93b": [
+"%s · ",
+"#cef7c09706474b38",
+" · ",
+"#10fe821749dc9b59",
+" · ",
+"#aad8041cb7509dbf",
+" · %s"
+],
+"e6490397ee9b3fa6": [
+"%s · ",
+"#cef7c09706474b38",
+" · ",
+"#10fe821749dc9b59",
+" · ",
+"#aad8041cb7509dbf",
+" · %s."
+],
+"a0017a68fcd9a66e": [
+"%s · ",
+"#cef7c09706474b38",
+" · ",
+"#10fe821749dc9b59",
+" · ",
+"#ea006817490fa9c5",
+" · ",
+"#aad8041cb7509dbf",
+" · %s"
+],
+"f863a7791e9e936f": [
+"%s · ",
+"#cef7c09706474b38",
+" · ",
+"#10fe821749dc9b59",
+" · ",
+"#ea006817490fa9c5",
+" · ",
+"#aad8041cb7509dbf",
+" · %s."
+],
+"954d73cb6a1e27c0": [
+"%s · ",
+"#cef7c09706474b38",
+" · ",
+"#10fe821749dc9b59",
+" · ",
+"#d7319e805273581b",
+" · ",
+"#aad8041cb7509dbf",
+" · %s"
+],
+"d7cd740da02e7753": [
+"%s · ",
+"#cef7c09706474b38",
+" · ",
+"#10fe821749dc9b59",
+" · ",
+"#d7319e805273581b",
+" · ",
+"#aad8041cb7509dbf",
+" · %s."
+],
+"66d36ff47cc6f111": [
+"#dfadc477aa20373e",
+"#bb019465c0ea12d6"
+],
+"f0aa2eb16f37cb10": [
+"1 ",
+"#a5b03048ebe345c4"
+],
+"ea8f8be70bfbefd4": [
+"1 ",
+"#a5b03048ebe345c4",
+"#bb019465c0ea12d6"
+],
+"1f55faa9c1c271a7": [
+"2 ",
+"#c68757b3b47b42ac"
+],
+"425a4759e53f75ab": [
+"2 ",
+"#c68757b3b47b42ac",
+"#bb019465c0ea12d6"
+],
+"43dc45bde80a2334": [
+"#c9bc07693f77cf82",
+"#bb019465c0ea12d6"
+],
+"44d699fcd60f6b60": [
+"They ",
+"#4015e9ce43edfb06",
+"#57992626e0cf3ac6",
+"a ",
+"#0c10f4a0c12ba892",
+" ",
+"#2af72f100c356273",
+" (%s). You ",
+"#4015e9ce43edfb06",
+" ",
+"#81fdc9813cebe055",
+". ",
+"#55276c10d84e1df7",
+"#2c5f64ab07ccb3e4",
+" y",
+"#162e31afc5ade88a",
+" ",
+"#c8d46d341bea4fd5",
+"#3501c7e67e015090",
+"up",
+"#5fc732311905cb27",
+"."
+]
+}
+}
