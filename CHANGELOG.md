@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.0
+
+- Adds 11 languages: Brazilian Portuguese, French, German, Italian, Polish, Turkish, Russian, Ukrainian, Vietnamese, Japanese and Korean.
+- The options menu shows three languages at a time, with arrows to see the rest.
+- Spanish: fixes radio slang and short labels that were translated too literally.
+- Turkish dotted and dotless "i" are kept apart in capital letters.
+- Adds a README in each language.
+
 ## 1.0.0
 
 - First public version, for Defilade v0.1.261.

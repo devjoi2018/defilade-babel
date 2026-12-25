@@ -4,7 +4,7 @@
 
 **Agrega más idiomas al menú de opciones de [Defilade](https://store.steampowered.com/app/5246700/Defilade/).**
 
-[English](README.md) · **Español**
+[English](README.md) · **Español** · [Português](README.pt_BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [Türkçe](README.tr.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
 <img src="docs/options.jpg" alt="Menú de opciones de Defilade en español, con ESPAÑOL en la lista de idiomas" width="760">
 
@@ -21,9 +21,20 @@ Mod gratuito hecho por un fan. No es oficial y no está afiliado a RBGames. Nece
 
 | Idioma | Estado |
 | --- | --- |
-| Español latino | Completo |
+| Español (Latinoamérica) | Completo |
+| Português (Brasil) | Completo |
+| Français | Completo |
+| Deutsch | Completo |
+| Italiano | Completo |
+| Polski | Completo |
+| Türkçe | Completo |
+| Русский | Completo |
+| Українська | Completo |
+| Tiếng Việt | Completo |
+| 日本語 | Completo |
+| 한국어 | Completo |
 
-Habrá más. Para pedir uno, abre un [issue](https://github.com/devjoi2018/defilade-babel/issues).
+Para pedir otro, abre un [issue](https://github.com/devjoi2018/defilade-babel/issues).
 
 El mod traduce menús, opciones, wiki, tutorial, avisos, globos de diálogo y mensajes de radio. Las voces siguen en inglés, igual que las imágenes de la wiki. En español también se quedan en inglés los términos que en Latinoamérica se dicen así, como HQ, FOB, sniper o ping.
 
@@ -33,7 +44,7 @@ El mod traduce menús, opciones, wiki, tutorial, avisos, globos de diálogo y me
 2. Descarga `defilade-babel.zip` de la [última versión](https://github.com/devjoi2018/defilade-babel/releases/latest).
 3. En Steam, haz clic derecho en **Defilade** → **Administrar** → **Ver archivos locales**. Se abre la carpeta del juego.
 4. Extrae ahí el contenido del zip. `hid.dll` y la carpeta `babel` deben quedar junto a `Defilade.exe`.
-5. Abre el juego, entra a **OPTIONS** y elige tu idioma arriba a la derecha.
+5. Abre el juego, entra a **OPTIONS** y elige tu idioma arriba a la derecha. Las flechas muestran los demás idiomas.
 
 No hay que instalar nada más. El juego inicia en inglés hasta que elijas, y recuerda tu elección.
 

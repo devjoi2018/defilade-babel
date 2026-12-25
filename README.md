@@ -4,7 +4,7 @@
 
 **Adds more languages to the options menu of [Defilade](https://store.steampowered.com/app/5246700/Defilade/).**
 
-**English** · [Español](README.es.md)
+**English** · [Español](README.es.md) · [Português](README.pt_BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [Türkçe](README.tr.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-3949D6.svg)](LICENSE)
 [![Defilade v0.1.261](https://img.shields.io/badge/Defilade-v0.1.261-FF6B4F.svg)](#compatibility)
@@ -25,9 +25,20 @@ A free fan-made mod. It is unofficial and not affiliated with RBGames. You need 
 
 | Language | Status |
 | --- | --- |
-| Español (Latin America) | Complete |
+| Español (Latinoamérica) | Complete |
+| Português (Brasil) | Complete |
+| Français | Complete |
+| Deutsch | Complete |
+| Italiano | Complete |
+| Polski | Complete |
+| Türkçe | Complete |
+| Русский | Complete |
+| Українська | Complete |
+| Tiếng Việt | Complete |
+| 日本語 | Complete |
+| 한국어 | Complete |
 
-More are planned. To ask for one, open an [issue](https://github.com/devjoi2018/defilade-babel/issues).
+To ask for another one, open an [issue](https://github.com/devjoi2018/defilade-babel/issues).
 
 The mod translates menus, options, wiki, tutorial, alerts, speech bubbles and radio messages. Voices stay in English, and so do the pictures inside the wiki.
 
@@ -39,7 +50,7 @@ The mod translates menus, options, wiki, tutorial, alerts, speech bubbles and ra
 2. Download `defilade-babel.zip` from the [latest release](https://github.com/devjoi2018/defilade-babel/releases/latest).
 3. In Steam, right-click **Defilade** → **Manage** → **Browse local files**. The game folder opens.
 4. Extract the zip there. `hid.dll` and the `babel` folder must sit next to `Defilade.exe`.
-5. Open the game, go to **OPTIONS** and pick your language at the top right.
+5. Open the game, go to **OPTIONS** and pick your language at the top right. The arrows show the other languages.
 
 There is nothing else to install. The game starts in English until you choose, and remembers your choice.
 

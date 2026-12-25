@@ -59,7 +59,10 @@ func messages(language: Dictionary) -> Dictionary:
 		var own := key.find("}=") if key.begins_with("{") else -1
 		var upper := key.substr(0, own + 2) + key.substr(own + 2).to_upper() if own > 0 else _upper(key)
 		if not out.has(upper):
-			out[upper] = String(out[key]).to_upper() if own > 0 else _upper(out[key])
+			var ours: String = out[key]
+			if language["id"] == "tr":
+				ours = _dotted(ours)
+			out[upper] = ours.to_upper() if own > 0 else _upper(ours)
 	print("[babel] %s: %d lines found in the game, %d not found" % [language["id"], texts.size() - lost, lost])
 	return out
 
@@ -139,6 +142,16 @@ func _script(raw: PackedByteArray, joined: bool) -> void:
 			pieces = 1 if text != null else 0
 			after_plus = false
 		at += 8 if wide else 5
+
+
+## Turkish has two letters i, and each has its own capital.
+func _dotted(s: String) -> String:
+	var out := ""
+	var at := 0
+	for mark in _keep.search_all(s):
+		out += s.substr(at, mark.get_start() - at).replace("i", "İ") + mark.get_string()
+		at = mark.get_end()
+	return out + s.substr(at).replace("i", "İ")
 
 
 ## Upper case that leaves the marks alone (%s, {NAME}, [b]).
