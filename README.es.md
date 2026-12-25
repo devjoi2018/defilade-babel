@@ -52,7 +52,7 @@ No hay que instalar nada más. El juego inicia en inglés hasta que elijas, y re
 
 **No aparece mi idioma.** Revisa que `hid.dll` esté en la misma carpeta que `Defilade.exe`, y no dentro de otra. Si el juego se actualizó hace poco, busca una versión nueva del mod.
 
-**El antivirus marca `hid.dll`.** Es un archivo sin firma que el juego carga al arrancar, y algunos antivirus desconfían de eso. El código está en [`loader/hid.c`](loader/hid.c) y puedes compilarlo tú. No desactives tu antivirus: si tienes dudas, no lo instales.
+**El antivirus marca `hid.dll`.** Puede pasar con los mods que se cargan de esta forma: el archivo no tiene firma y el juego lo abre al arrancar, y eso basta para que algunos antivirus desconfíen. Lo único que hace es agregar los idiomas al menú. No se conecta a internet ni recoge datos, y todo el código está aquí para que cualquiera lo lea: empieza por [`loader/hid.c`](loader/hid.c). Si lo prefieres, puedes [compilarlo tú](README.md#contributing) en lugar de usar el del zip. No hace falta que desactives tu antivirus y, si te queda alguna duda, [pregunta en un issue](https://github.com/devjoi2018/defilade-babel/issues/new) antes de instalarlo.
 
 **Un texto sale en inglés, cortado o suena raro.** Abre un [issue](https://github.com/devjoi2018/defilade-babel/issues) con una captura.
 

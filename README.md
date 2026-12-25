@@ -58,7 +58,7 @@ There is nothing else to install. The game starts in English until you choose, a
 
 **My language is not listed.** Check that `hid.dll` is in the same folder as `Defilade.exe`, not inside another folder. If the game was updated recently, look for a new version of the mod.
 
-**My antivirus flags `hid.dll`.** It is an unsigned file that the game loads at startup, and some antivirus programs distrust that. Its code is in [`loader/hid.c`](loader/hid.c) and you can build it yourself. Do not turn off your antivirus: if in doubt, do not install the mod.
+**My antivirus flags `hid.dll`.** This can happen with mods that load this way: the file is unsigned and the game opens it at startup, which is enough for some antivirus programs to be wary. All it does is add the languages to the menu. It does not connect to the internet or collect data, and the full code is here for anyone to read: start with [`loader/hid.c`](loader/hid.c). If you prefer, you can [build it yourself](#contributing) instead of using the one in the zip. There is no need to turn off your antivirus, and if you are still unsure, [ask in an issue](https://github.com/devjoi2018/defilade-babel/issues/new) before installing.
 
 **Some text is in English, cut off or sounds odd.** Open an [issue](https://github.com/devjoi2018/defilade-babel/issues) with a screenshot.
 

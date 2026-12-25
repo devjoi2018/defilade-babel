@@ -5,7 +5,7 @@
 !/CHANGELOG.md
 !/LICENSE
 !/README.md
-!/README.es.md
+!/README.*.md
 !/babel/
 !/docs/
 !/loader/
