@@ -54,7 +54,7 @@ Nic więcej nie trzeba instalować. Gra uruchamia się po angielsku, dopóki nie
 
 ## Zgodność
 
-- Windows i Defilade **v0.1.261**.
+- Windows i Defilade **v0.1.275**.
 - **Tylko jeden mod językowy naraz.** Inne mody tłumaczące Defilade też mogą używać `hid.dll` lub zmieniać to samo menu. Odinstaluj je przed instalacją tego i nie mieszaj ich plików.
 - **Tryb wieloosobowy nie był testowany.** Mod dostosowuje skrypty gry w pamięci. Używaj go przeciw AI albo na własne ryzyko.
 - Po aktualizacji gry nowe teksty pojawiają się po angielsku. Jeśli zmieni się menu języków, dodane języki znikną do czasu aktualizacji moda; został zrobiony tak, by gra nadal uruchamiała się normalnie.

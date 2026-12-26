@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.1
+
+- Updated for Defilade v0.1.275, the Christmas update.
+- Translates the new menus, tips, wiki pages and patch notes into all 12 languages.
+- Labels that had gone back to English after the game update are translated again.
+
 ## 1.1.0
 
 - Adds 11 languages: Brazilian Portuguese, French, German, Italian, Polish, Turkish, Russian, Ukrainian, Vietnamese, Japanese and Korean.

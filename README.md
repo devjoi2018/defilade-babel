@@ -7,7 +7,7 @@
 **English** · [Español](README.es.md) · [Português](README.pt_BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [Türkçe](README.tr.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-3949D6.svg)](LICENSE)
-[![Defilade v0.1.261](https://img.shields.io/badge/Defilade-v0.1.261-FF6B4F.svg)](#compatibility)
+[![Defilade v0.1.275](https://img.shields.io/badge/Defilade-v0.1.275-FF6B4F.svg)](#compatibility)
 [![Latest release](https://img.shields.io/github/v/release/devjoi2018/defilade-babel?label=download&color=2E8B57)](https://github.com/devjoi2018/defilade-babel/releases/latest)
 
 <img src="docs/options.jpg" alt="Defilade options menu in Spanish, with ESPAÑOL in the language list" width="760">
@@ -60,7 +60,7 @@ There is nothing else to install. The game starts in English until you choose, a
 
 ## Compatibility
 
-- Windows and Defilade **v0.1.261**.
+- Windows and Defilade **v0.1.275**.
 - **Only one language mod at a time.** Other translation mods for Defilade may also use `hid.dll` or change the same menu. Uninstall them before installing this one, and never mix their files.
 - **Multiplayer is untested.** The mod adapts game scripts in memory. Use it against the AI, or at your own risk.
 - After a game update, new text shows in English. If the game's language menu changes, the added languages disappear until the mod is updated; the game is designed to keep starting normally.

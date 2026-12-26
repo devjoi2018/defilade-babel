@@ -16,8 +16,8 @@
 "scripts/ui/saved_games_page.gdc",
 "scripts/ui/force_menu.gdc",
 "scripts/core/save_game.gdc",
-"scripts/core/quick_match.gdc",
 "scripts/ui/command.gdc",
+"scripts/core/quick_match.gdc",
 "scripts/ui/loadout_menu.gdc",
 "scripts/ui/lobby_page.gdc",
 "scripts/ui/sandbox_mind.gdc",
@@ -39,9 +39,11 @@
 "scripts/core/net_garrison.gdc",
 "scripts/modes/first_battle.gdc",
 "scripts/ui/match_wait_card.gdc",
+"scripts/ui/wiki/wiki_before.gdc",
 "scripts/ui/campaign_prisoners_panel.gdc",
 "scripts/ui/clip_share_panel.gdc",
 "scripts/ui/hunt_page.gdc",
+"scripts/ui/tester_menu.gdc",
 "scripts/ai/order_why.gdc",
 "scripts/ui/after_action.gdc",
 "scripts/ui/campaign_map_guns.gdc",
@@ -52,7 +54,7 @@
 "scripts/ui/auto_battler_page.gdc",
 "scripts/ui/rts_panel.gdc",
 "scripts/ui/sandbox_tray.gdc",
-"scripts/ui/tester_menu.gdc",
+"scripts/ai/campaign_commander.gdc",
 "scripts/core/graphics_fallback.gdc",
 "scripts/core/steam_clips.gdc",
 "scripts/ui/campaign_map.gdc",
@@ -64,8 +66,10 @@
 "scripts/ui/royale_page.gdc",
 "scripts/ui/rts_radar.gdc",
 "scripts/ui/rts_sidebar.gdc",
-"scripts/ai/campaign_commander.gdc",
 "scripts/core/build_order.gdc",
+"scripts/core/lobby_host.gdc",
+"scripts/core/steam_join.gdc",
+"scripts/modes/campaign.gdc",
 "scripts/ui/aar_story.gdc",
 "scripts/ui/campaign_arrivals.gdc",
 "scripts/ui/campaign_diary_panel.gdc",
@@ -82,7 +86,9 @@
 "scripts/ui/tv_card.gdc",
 "scripts/ui/ui_guide_sandbox.gdc",
 "scripts/world/map_gen.gdc",
-"scripts/core/steam_join.gdc",
+"scripts/core/mp_split.gdc",
+"scripts/core/save_codec.gdc",
+"scripts/core/solo_split.gdc",
 "scripts/core/steam_link.gdc",
 "scripts/logistics/rts_economy.gdc",
 "scripts/ui/campaign_map_morale.gdc",
@@ -106,13 +112,17 @@
 "scripts/ui/ui_guide.gdc",
 "scripts/ui/ui_guide_spots.gdc",
 "scripts/core/early_access.gdc",
+"scripts/core/lobby_games.gdc",
 "scripts/core/net_front_mode_test.gdc",
+"scripts/core/new_content.gdc",
+"scripts/core/split_life.gdc",
+"scripts/fx/blast_sound.gdc",
 "scripts/fx/para_canopy.gdc",
 "scripts/logistics/campaign_reinforcements.gdc",
 "scripts/logistics/campaign_victory.gdc",
 "scripts/logistics/capture_points.gdc",
 "scripts/logistics/front_drive_in.gdc",
-"scripts/logistics/general_mind.gdc",
+"scripts/logistics/gambit_spade.gdc",
 "scripts/logistics/rts_empty_base.gdc",
 "scripts/modes/benchmark.gdc",
 "scripts/modes/hunt_drops.gdc",
@@ -134,6 +144,7 @@
 "scripts/ui/perf_lab_panel.gdc",
 "scripts/ui/report_guide.gdc",
 "scripts/ui/royale_roster.gdc",
+"scripts/ui/seats_page.gdc",
 "scripts/ui/stats_sheet.gdc",
 "scripts/ui/tos_fire_plan.gdc",
 "scripts/ui/trench_markers.gdc",
@@ -684,6 +695,77 @@
 "#3501c7e67e015090",
 "up",
 "#5fc732311905cb27",
+"."
+],
+"ebd3d7bb41be57e9": [
+"#e0b83b1ec4c2c607",
+" IS NOT RESPONDING · %d S"
+],
+"37987794d8494034": [
+"#e0b83b1ec4c2c607",
+" IS NOT RESPONDING · %d S",
+"#d5ff78a5d7f71dee"
+],
+"e71b9fa603ab4aec": [
+"%s · %d ",
+"#97d986e2afa2c729",
+" · %d ",
+"#56c97903eddc9534",
+"s"
+],
+"b892b11656c156c2": [
+"%s · %d ",
+"#97d986e2afa2c729",
+" · %d ",
+"#56c97903eddc9534",
+"s."
+],
+"8d4e23c5be485b88": [
+"%s · %d ",
+"#97d986e2afa2c729",
+" · %d ",
+"#56c97903eddc9534",
+"s",
+"#bb019465c0ea12d6"
+],
+"ac5be9de7b91607c": [
+"%s · %d ",
+"#97d986e2afa2c729",
+" · %d ",
+"#56c97903eddc9534",
+"s",
+"#bb019465c0ea12d6",
+"."
+],
+"80e3357370aaf12c": [
+"%s · %d ",
+"#0248294805144aa6",
+" · %d ",
+"#56c97903eddc9534",
+"s"
+],
+"2fcf5f2c1a2ae348": [
+"%s · %d ",
+"#0248294805144aa6",
+" · %d ",
+"#56c97903eddc9534",
+"s."
+],
+"bef1f7f3ceee7963": [
+"%s · %d ",
+"#0248294805144aa6",
+" · %d ",
+"#56c97903eddc9534",
+"s",
+"#bb019465c0ea12d6"
+],
+"28eda175fbc682b9": [
+"%s · %d ",
+"#0248294805144aa6",
+" · %d ",
+"#56c97903eddc9534",
+"s",
+"#bb019465c0ea12d6",
 "."
 ]
 }
