@@ -56,7 +56,7 @@ Başka bir şey kurmanız gerekmez. Siz seçene kadar oyun İngilizce açılır 
 
 - Windows ve Defilade **v0.1.277**.
 - **Aynı anda yalnızca bir dil modu.** Defilade için başka çeviri modları da `hid.dll` kullanabilir veya aynı menüyü değiştirebilir. Bunu kurmadan önce onları kaldırın ve dosyalarını karıştırmayın.
-- **Çok oyunculu mod denenmedi.** Mod, oyun betiklerini bellekte uyarlar. Yapay zekâya karşı ya da riski size ait olmak üzere kullanın.
+- **Çok oyunculu modda çalışır.** Mod yalnızca sizde olsa yeter: modu olmayan arkadaşlarınızla oynayabilirsiniz ve dil yalnızca sizde değişir.
 - Oyun güncellendiğinde yeni metinler İngilizce görünür. Oyunun dil menüsü değişirse eklenen diller mod güncellenene kadar kaybolur; mod, oyunun normal açılmaya devam edeceği şekilde tasarlandı.
 
 ## Sık karşılaşılan sorunlar

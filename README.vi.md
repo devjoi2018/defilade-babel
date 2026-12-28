@@ -56,7 +56,7 @@ Không cần cài gì thêm. Trò chơi khởi động bằng tiếng Anh cho đ
 
 - Windows và Defilade **v0.1.277**.
 - **Mỗi lần chỉ dùng một mod ngôn ngữ.** Các mod dịch khác cho Defilade cũng có thể dùng `hid.dll` hoặc sửa cùng menu. Hãy gỡ chúng trước khi cài mod này và đừng trộn lẫn tệp.
-- **Chưa thử chế độ nhiều người chơi.** Mod điều chỉnh một số script của trò chơi trong bộ nhớ. Hãy dùng khi đấu với AI, hoặc tự chịu rủi ro.
+- **Chơi được ở chế độ nhiều người chơi.** Chỉ bạn cần cài mod: bạn có thể chơi với bạn bè không có mod, và ngôn ngữ chỉ thay đổi trên máy của bạn.
 - Sau khi trò chơi cập nhật, văn bản mới hiện bằng tiếng Anh. Nếu menu ngôn ngữ thay đổi, các ngôn ngữ thêm vào sẽ biến mất cho đến khi mod được cập nhật; mod được thiết kế để trò chơi vẫn khởi động bình thường.
 
 ## Sự cố thường gặp

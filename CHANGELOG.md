@@ -7,6 +7,7 @@
 - Labels that had gone back to English after the game update are translated again.
 - Translates about 1,200 lines that had stayed in English since the first version: why something cannot be built or ordered, unit states, campaign radio, multiplayer and replay messages.
 - The arrow keys on the hotkey board show their own names again, and long titles no longer overlap.
+- The mod works in multiplayer, and only the player who wants another language needs it.
 
 ## 1.1.1
 

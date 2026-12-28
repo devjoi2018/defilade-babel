@@ -56,7 +56,7 @@ Não é preciso instalar mais nada. O jogo começa em inglês até você escolhe
 
 - Windows e Defilade **v0.1.277**.
 - **Apenas um mod de idioma por vez.** Outros mods de tradução do Defilade também podem usar `hid.dll` ou alterar o mesmo menu. Desinstale-os antes de instalar este e não misture os arquivos.
-- **Multijogador: não testado.** O mod adapta scripts do jogo na memória. Use contra a IA ou por sua conta e risco.
+- **Funciona no multijogador.** Só você precisa do mod: dá para jogar com amigos que não o têm, e o idioma muda só para você.
 - Depois de uma atualização do jogo, os textos novos aparecem em inglês. Se o menu de idiomas do jogo mudar, os idiomas adicionados somem até sair uma nova versão do mod; ele foi feito para que o jogo continue abrindo normalmente.
 
 ## Problemas comuns
