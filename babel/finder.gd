@@ -2,6 +2,11 @@ extends RefCounted
 ## Finds the original English line of every translation inside the player's own copy of the game.
 ## The language files only carry a fingerprint of the English, never the text itself.
 
+## English helper words the game slips into a sentence ("%d of our men %s taken"). The translations do without them.
+const HELPERS := ["is", "are", "was", "were", "its", "their"]
+## Two loose words in a row cannot be told apart, so these lines get one version per verb.
+const PAIR := ": %s %s."
+const PAIR_VERBS := ["dug", "laid"]
 const KEEP := "%(?:%|[-+0#]*\\d*(?:\\.\\d+)?[sdifxXeEgGc])|\\{\\w+\\}|\\[[^\\]]*\\]"
 
 var _patcher: GDScript
@@ -63,8 +68,28 @@ func messages(language: Dictionary) -> Dictionary:
 			if language["id"] == "tr":
 				ours = _dotted(ours)
 			out[upper] = ours.to_upper() if own > 0 else _upper(ours)
+	for word: String in HELPERS:
+		if not out.has(word):
+			out[word] = ""
+	for key: String in out.keys():
+		if key.ends_with(PAIR):
+			var ours := String(out[key])
+			var at := ours.rfind("%s")
+			for verb: String in PAIR_VERBS:
+				out[key.trim_suffix(PAIR) + ": %s " + verb + "."] = ours.left(at) + ours.substr(at + 2)
+	# Some lines start with a joint (" · MOVING", "\nNOBODY ON IT") that the game drops or draws apart.
+	for key: String in out.keys():
+		var bare := _bare(key)
+		if bare != key and bare.length() > 2 and not out.has(bare):
+			out[bare] = _bare(out[key])
 	print("[babel] %s: %d lines found in the game, %d not found" % [language["id"], texts.size() - lost, lost])
 	return out
+
+
+func _bare(s: String) -> String:
+	while s.left(1) in [" ", "·", "\n"] and not s.is_empty():
+		s = s.substr(1)
+	return s
 
 
 func _check(s: String) -> void:

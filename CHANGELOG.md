@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.2
+
+- Updated for Defilade v0.1.277.
+- Translates the new battle messages, zoom keys, tips, wiki changes and patch notes into all 12 languages.
+- Labels that had gone back to English after the game update are translated again.
+- Translates about 1,200 lines that had stayed in English since the first version: why something cannot be built or ordered, unit states, campaign radio, multiplayer and replay messages.
+- The arrow keys on the hotkey board show their own names again, and long titles no longer overlap.
+
 ## 1.1.1
 
 - Updated for Defilade v0.1.275, the Christmas update.
